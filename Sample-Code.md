@@ -45,4 +45,8 @@ if response.status_code == 200:
     print("Data successfully loaded.")
 else:
     print("An error occurred while loading the data.")
+```
+Make sure to replace <access_token> with the actual access token obtained through the authentication process. Also, replace {tenantId} with the specific tenant ID of the target tenant.
 
+# Next Steps
+Feel free to modify the code snippet according to your programming language and platform requirements. Test it with your own JSON payload and make adjustments as needed. If you encounter any issues or need further assistance, please reach out to our support team through the links provided in the [Support](Support) section.
