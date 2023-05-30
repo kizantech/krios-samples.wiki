@@ -33,20 +33,21 @@ For `application/json` and `text/json` content types, the request payload should
 ```
 Replace "property1", "property2", and so on with the actual property names and their respective data types specific to your API requests.
 
-application/*+json
+## application/*+json
 For the application/*+json content type, the request payload should follow the same JSON schema as mentioned above.
 
-text/csv
+## text/csv
 For the text/csv content type, the request payload should be formatted as comma-separated values (CSV) with each line representing a separate record. The first line should contain the column headers, and subsequent lines should contain the corresponding values.
 
-Response Data
+# Response Data
 The Krios API returns response data in the following formats:
 
 Supported Content Types:
-text/plain
-application/json
-text/json
-text/plain, application/json, and text/json
+* text/plain
+* application/json
+* text/json
+
+## text/plain, application/json, and text/json
 For text/plain, application/json, and text/json content types, the response data adheres to the following JSON schema:
 
 ```json
