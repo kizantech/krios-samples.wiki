@@ -66,3 +66,8 @@ For text/plain, application/json, and text/json content types, the response data
 }
 ```
 Replace "property1", "property2", and so on with the actual property names and their respective data types specific to your API responses.
+
+# Next Steps
+Now that you have an understanding of the data formats used in the Krios API, you can proceed with implementing the necessary logic in your application to handle request payloads and process response data.
+
+If you have any questions or need further assistance, please reach out to our support team through the links provided in the [Support](Support) section.
