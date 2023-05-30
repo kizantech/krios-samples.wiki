@@ -17,19 +17,32 @@ When making API requests to the Krios API, you should format the request payload
 For `application/json` and `text/json` content types, the request payload should adhere to the following JSON schema:
 
 ```json
-{
-  "type": "object",
-  "properties": {
-    "property1": {
-      "type": "string"
+[
+    {
+        "UserPrincipalName": "user1@example.com",
+        "PtoBalance": 10.5,
+        "EmployeeId": "EMP001",
+        "Dob": "1990-05-15",
+        "WorkAnniversary": "2020-07-01",
+        "NextPayroll": "2023-06-15",
+        "CustomData1": "Custom Value 1",
+        "CustomData2": "Custom Value 2",
+        "CustomData3": "Custom Value 3"
     },
-    "property2": {
-      "type": "integer"
+    {
+        "UserPrincipalName": "user2@example.com",
+        "PtoBalance": 7.8,
+        "EmployeeId": "EMP002",
+        "Dob": "1985-10-22",
+        "WorkAnniversary": "2019-12-05",
+        "NextPayroll": "2023-06-15",
+        "CustomData1": "Custom Value 1",
+        "CustomData2": "Custom Value 2",
+        "CustomData3": "Custom Value 3"
     },
-    ...
-  },
-  "additionalProperties": false
-}
+    // Add more users following the same structure
+    // ...
+]
 ```
 Replace "property1", "property2", and so on with the actual property names and their respective data types specific to your API requests.
 
@@ -51,19 +64,32 @@ Supported Content Types:
 For text/plain, application/json, and text/json content types, the response data adheres to the following JSON schema:
 
 ```json
-{
-  "type": "object",
-  "properties": {
-    "property1": {
-      "type": "string"
+[
+    {
+        "UserPrincipalName": "user1@example.com",
+        "PtoBalance": 10.5,
+        "EmployeeId": "EMP001",
+        "Dob": "1990-05-15",
+        "WorkAnniversary": "2020-07-01",
+        "NextPayroll": "2023-06-15",
+        "CustomData1": "Custom Value 1",
+        "CustomData2": "Custom Value 2",
+        "CustomData3": "Custom Value 3"
     },
-    "property2": {
-      "type": "integer"
+    {
+        "UserPrincipalName": "user2@example.com",
+        "PtoBalance": 7.8,
+        "EmployeeId": "EMP002",
+        "Dob": "1985-10-22",
+        "WorkAnniversary": "2019-12-05",
+        "NextPayroll": "2023-06-15",
+        "CustomData1": "Custom Value 1",
+        "CustomData2": "Custom Value 2",
+        "CustomData3": "Custom Value 3"
     },
-    ...
-  },
-  "additionalProperties": false
-}
+    // Add more users following the same structure
+    // ...
+]
 ```
 Replace "property1", "property2", and so on with the actual property names and their respective data types specific to your API responses.
 
