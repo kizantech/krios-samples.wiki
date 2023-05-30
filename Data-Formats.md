@@ -44,7 +44,7 @@ For `application/json` and `text/json` content types, the request payload should
     // ...
 ]
 ```
-Replace "property1", "property2", and so on with the actual property names and their respective data types specific to your API requests.
+The CustomData(X) Fields can be used to represent any custom data you wish to show on the card.
 
 ## application/*+json
 For the application/*+json content type, the request payload should follow the same JSON schema as mentioned above.
